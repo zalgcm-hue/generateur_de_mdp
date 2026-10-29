@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Générateur de mots de passe sécurisées</title>
+</head>
+<body>
+     <header class="entete">
+            <h1>Générateur de mots de passe</h1>
+            <p>Créez un mot de passe adapté à vos besoins.</p>
+     </header>
+
+    <section class="carte">
+    <h2>Personnaliser le mot de passe</h2>
+
+    <label for="longueur">Longueur du mot de passe</label>
+    <input
+    type="number"
+    id="longueur"
+    min="4"
+    max="64"
+    value="16">
+
+    <h3>Caractères à utiliser</h3>
+
+    <div class="options">
+ <label>
+    <input type="checkbox" id="majuscules" checked>
+    <!-- Lettres majuscules (A-Z) -->
+ </label>
+
+ <label>
+    <input type="checkbox" id="minuscules" checked>
+    <!-- Lettres minuscules (a-z) -->
+</label>
+
+<label>
+    <input type="checkbox" id="chiffres" checked>
+    <!-- Chiffres (0-9) -->
+ </label>
+
+<label>
+        <input type="checkbox" id="symboles" checked>
+        <!-- Symboles (!, ?, @...) -->
+</label>
+
+    </div>
+
+ <!-- <button id="bouton-generer" type="button">
+Générer un mot de passe
+</button> -->
+
+<div class="resultat">
+<label for="mot-de-passe">Votre mot de passe</label>
+
+<input
+type="text"
+id="mot-de-passe"
+readonly
+placeholder="Votre mot de passe apparaîtra ici"
+aria-live="polite">
+
+<button id="bouton-copier" type="button">
+    Copier le mot de passe
+    </button>
+
+<p id="message" aria-live="polite"></p>
+<p id="force">Force estimée : —</p>
+</div>
+</section>
+
+    <footer class="pied-de-page">
+            <p>Projet personnel réalisé en HTML, CSS et JavaScript.</p>
+    </footer>
+
+</body>
+</html>
+
+
+</body>
+</html>
