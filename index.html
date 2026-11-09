@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Générateur de mots de passe sécurisées</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <main class="contenu-principal">
@@ -25,28 +27,27 @@
 
     <h3>Caractères à utiliser</h3>
 
-    <div class="options">
- <label>
-    <input type="checkbox" id="majuscules" checked>
-    <!-- Lettres majuscules (A-Z) -->
- </label>
+<div class="options">
+    <label>
+        <input type="checkbox" id="majuscules" checked>
+        Lettres majuscules (A-Z)
+    </label>
 
- <label>
-    <input type="checkbox" id="minuscules" checked>
-    <!-- Lettres minuscules (a-z) -->
-</label>
+    <label>
+        <input type="checkbox" id="minuscules" checked>
+        Lettres minuscules (a-z)
+    </label>
 
-<label>
-    <input type="checkbox" id="chiffres" checked>
-    <!-- Chiffres (0-9) -->
- </label>
+    <label>
+        <input type="checkbox" id="chiffres" checked>
+        Chiffres (0-9)
+    </label>
 
-<label>
+    <label>
         <input type="checkbox" id="symboles" checked>
-        <!-- Symboles (!, ?, @...) -->
-</label>
-
-    </div>
+        Symboles (!, ?, @...)
+    </label>
+</div>
 
 <button id="bouton-generer" type="button">
 Générer un mot de passe

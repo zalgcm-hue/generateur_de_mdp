@@ -23,7 +23,13 @@ function aleatoire(max) {
     return tampon[0] % max;
 }
  
-
+function melanger(tableau) {
+    for (let i = tableau.length - 1; i > 0; i--) {
+        const j = aleatoire(i + 1);
+        [tableau[i], tableau[j]] = [tableau[j], tableau[i]];
+    }
+    return tableau;
+}
  
 function afficherMessage(texte, erreur = false) {
     message.textContent = texte;
@@ -55,7 +61,10 @@ function genererMotDePasse() {
         afficherMessage("Cochez au moins un type de caractères.", true);
         return;
     }
- 
+     if (longueur < jeuxChoisis.length) {
+        afficherMessage("La longueur est trop courte pour les options choisies.", true);
+        return;
+    }
  
     const alphabet = jeuxChoisis.join("");
  
